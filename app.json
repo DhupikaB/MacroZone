@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "MacroZone",
-    "slug": "MacroZone",
+    "slug": "macro",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -39,6 +39,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "2c8ba354-171b-4cc9-ab8f-05e976858a13"
+      }
+    },
+    "owner": "dhupikab"
   }
 }
